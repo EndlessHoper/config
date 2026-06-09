@@ -1,0 +1,29 @@
+theme = Catppuccin Frappe
+auto-update-channel = tip
+
+# font-family = "SF Mono"
+# font-size = 14
+# font-thicken = true
+# font-thicken-strength = 35
+
+font-family = "Miracode"
+font-size = 16
+font-thicken = true
+font-thicken-strength = 200
+adjust-cell-height = 4
+
+# font-family = "Monocraft"
+# font-thicken = true
+# font-thicken-strength = 80
+# font-size = 16
+# adjust-cell-height = 0
+
+# font-family = "Symbols Nerd Font Mono"
+
+background-opacity = 0.8
+background-blur = true
+
+cursor-style = bar
+macos-option-as-alt = right
+
+keybind = shift+enter=text:\x1b\r
